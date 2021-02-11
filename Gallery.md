@@ -42,22 +42,3 @@ Here are examples or guides of where comics have been used effectively in storyt
 - **Comic storytelling**: I love how Pablo Stanley, a UI/UX designer, uses comic into storytelling. [Check this out](https://thedesignteam.io/the-devil-is-in-the-details-77996218e5f8).
 
 If you find good examples, please [add a comment](https://github.com/gramener/comicgen/issues/21). We'll include them.
-
-
-## People
-
-People working on storytelling / data visualization through comics include:
-
-- [Chris Lysy](https://freshspectrum.com/blog/)
-- [Martin Telefont](https://twitter.com/martintelefont) (see [Data Visualization Comics](https://medium.com/data-visualization-society/data-visualization-comics-68bb2c03fd3e))
-- [Matt Hong](https://twitter.com/matthongnet)
-- [Natalia Kiseleva](https://twitter.com/eolay13)
-- [Neil Cohn](http://visuallanguagelab.com/)
-- [Pablo Stanley](https://www.instagram.com/pablostanley/) - see
-    [OpenPeeps](https://www.openpeeps.com/),
-    [Humaans](https://www.humaaans.com/),
-    [OpenDoodles](https://www.opendoodles.com/)
-- [Susie Lu](https://twitter.com/datatoviz)
-- [Taryn Read](https://twitter.com/indiedataviz)
-
-If you know of more people, please [add a comment](https://github.com/gramener/comicgen/issues/25). We'll include them.
